@@ -20,9 +20,11 @@
 > AI 时代，判断力比代码量更值钱。
 > 做 AI 的协作者，而不是被替代者。
 
-#### 📫 联系
+#### 📫 网站
 
-- Email: jiamaozou@gmail.com
+- [AI学习笔记](https://tonyzou.biz/) 
+- [个人博客](https://blog.tonyzou.biz/) 
+
 
 #### 我的记录
 我的一些仓库:
