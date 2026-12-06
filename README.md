@@ -22,6 +22,14 @@
 
 ---
 
+## 📸 项目实拍预览
+
+| MyNote · 双引擎 Hybrid RAG 白盒对比实验室 | 个人全栈博客 · Agentic RAG 与专栏矩阵 |
+| :---: | :---: |
+| <a href="https://github.com/maoemao/my_note"><img src="./assets/mynote-rag-compare.png" alt="MyNote 双引擎 RAG 对比" /></a> | <a href="https://blog.tonyzou.biz/"><img src="./assets/blog-home.png" alt="Tony's Blog 首页" /></a> |
+
+---
+
 ## 🤖 近期 AI / RAG / Agent 实战项目
 
 | 项目 | 定位与核心架构 | 在线 / 仓库 |
