@@ -38,9 +38,6 @@
   <sub><b>Grab Popcorn（吃瓜整活局）</b> · Next.js + Gemini 三模型池自动抓取与 AI 三句话省流</sub>
 </p>
 
----: | :---: |
-| <a href="https://github.com/maoemao/my_note"><img src="./assets/mynote-rag-compare.png" alt="MyNote 双引擎 RAG 对比" /></a> | <a href="https://blog.tonyzou.biz/"><img src="./assets/blog-home.png" alt="Tony's Blog 首页" /></a> |
-
 ---
 
 ## 🤖 近期 AI / RAG / Agent 实战项目
