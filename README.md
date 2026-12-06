@@ -28,6 +28,19 @@
 | :---: | :---: |
 | <a href="https://github.com/maoemao/my_note"><img src="./assets/mynote-rag-compare.png" alt="MyNote 双引擎 RAG 对比" /></a> | <a href="https://blog.tonyzou.biz/"><img src="./assets/blog-home.png" alt="Tony's Blog 首页" /></a> |
 
+| Chat Agent Lab · ReAct 工具调用与执行轨迹 | GitHub Sort Out · AI 仓库智能整理与检索 |
+| :---: | :---: |
+| <a href="https://github.com/maoemao/chat_agent_learning"><img src="./assets/chat-agent-learning.png" alt="Chat Agent Learning" /></a> | <a href="https://github.com/maoemao/github_sort_out"><img src="./assets/github-sort-out.png" alt="GitHub Sort Out" /></a> |
+
+<p align="center">
+  <a href="https://fun.tonyzou.biz/"><img src="./assets/grab-popcorn.png" width="76%" alt="吃瓜整活局 AI 省流与神吐槽" /></a>
+  <br />
+  <sub><b>Grab Popcorn（吃瓜整活局）</b> · Next.js + Gemini 三模型池自动抓取与 AI 三句话省流</sub>
+</p>
+
+---: | :---: |
+| <a href="https://github.com/maoemao/my_note"><img src="./assets/mynote-rag-compare.png" alt="MyNote 双引擎 RAG 对比" /></a> | <a href="https://blog.tonyzou.biz/"><img src="./assets/blog-home.png" alt="Tony's Blog 首页" /></a> |
+
 ---
 
 ## 🤖 近期 AI / RAG / Agent 实战项目
